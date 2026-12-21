@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Desktop control">
+  <rect x="6" y="8" width="24" height="15" rx="2" fill="#1e293b" stroke="#3b82f6" stroke-width="1.8"/>
+  <path d="M13 27.5h10" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M21 13.5l6.5 3-3 .9 1.9 3.1-1.7.9-1.9-3.1-2 2.2z" fill="#f59e0b"/>
+</svg>

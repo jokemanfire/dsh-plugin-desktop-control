@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Desktop control",
+    "description": "Controls this machine's X11 desktop with the real mouse and keyboard through twelve tools: downscaled or cropped screenshots, window list, window focus, pointer move, click, drag, scroll, typing, key combos, clipboard text, local wait conditions and batched action sequences. Screenshots are JPEG/PNG files saved under the configured output directory and sent to the active model route, so screen content leaves the machine for the model provider. Requires an X11 session with python3, python-xlib, ImageMagick import and Pillow; actions drive the user's real pointer, keyboard, clipboard and focused windows, so take a screenshot first. Turning the plugin off removes all desktop_* tools; setting input to false keeps screenshots, window listing and wait tools but disables mouse, keyboard, focus, clipboard and input actions."
+  }
+}

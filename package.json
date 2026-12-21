@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-plugin-desktop-control",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Controls this machine's X11 desktop with the real mouse and keyboard through screenshot, window, pointer, keyboard, clipboard, wait and batched-sequence tools.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "helper/x11.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
